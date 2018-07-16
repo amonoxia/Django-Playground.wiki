@@ -10,6 +10,6 @@ https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/development_en
 ## How to install Django
 https://docs.djangoproject.com/en/2.0/topics/install/
 
-# Guide to PEP8
+## Guide to PEP8
 https://pybit.es/pep8.html
 
